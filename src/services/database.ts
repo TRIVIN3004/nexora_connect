@@ -1019,6 +1019,26 @@ const defaultUsers: User[] = [
     designation: 'Cybersecurity Analyst',
     organization: 'Gonexora Techs',
     password: 'Nivethashree@123'
+  },
+  {
+    id: 'suryamvs367@gmail.com',
+    email: 'suryamvs367@gmail.com',
+    name: 'SURYA. S',
+    role: 'EMPLOYEE',
+    avatarUrl: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150',
+    designation: 'AI/ML Intern',
+    organization: 'Gonexora Techs',
+    password: 'Nexora@123'
+  },
+  {
+    id: 'surya@nexora.com',
+    email: 'surya@nexora.com',
+    name: 'SURYA. S',
+    role: 'EMPLOYEE',
+    avatarUrl: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150',
+    designation: 'AI/ML Intern',
+    organization: 'Gonexora Techs',
+    password: 'Surya@123'
   }
 ];
 
