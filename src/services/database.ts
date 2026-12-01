@@ -979,6 +979,26 @@ const defaultUsers: User[] = [
     designation: 'Software Developer',
     organization: 'Gonexora Techs',
     password: 'Kirthi@123'
+  },
+  {
+    id: 'samyuktha.sr1509@gmail.com',
+    email: 'samyuktha.sr1509@gmail.com',
+    name: 'Samyuktha',
+    role: 'EMPLOYEE',
+    avatarUrl: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=150',
+    designation: 'Cybersecurity Analyst',
+    organization: 'Gonexora Techs',
+    password: 'Nexora@123'
+  },
+  {
+    id: 'samyuktha@nexora.com',
+    email: 'samyuktha@nexora.com',
+    name: 'Samyuktha',
+    role: 'EMPLOYEE',
+    avatarUrl: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=150',
+    designation: 'Cybersecurity Analyst',
+    organization: 'Gonexora Techs',
+    password: 'Samyuktha@123'
   }
 ];
 
