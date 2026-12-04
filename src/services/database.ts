@@ -1039,6 +1039,26 @@ const defaultUsers: User[] = [
     designation: 'AI/ML Intern',
     organization: 'Gonexora Techs',
     password: 'Surya@123'
+  },
+  {
+    id: 'dharshankanagaraj09@gmail.com',
+    email: 'dharshankanagaraj09@gmail.com',
+    name: 'Dharshan',
+    role: 'EMPLOYEE',
+    avatarUrl: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=150',
+    designation: 'AI/ML Mentor',
+    organization: 'Gonexora Techs',
+    password: 'Nexora@123'
+  },
+  {
+    id: 'dharshan@nexora.com',
+    email: 'dharshan@nexora.com',
+    name: 'Dharshan',
+    role: 'EMPLOYEE',
+    avatarUrl: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=150',
+    designation: 'AI/ML Mentor',
+    organization: 'Gonexora Techs',
+    password: 'Dharshan@123'
   }
 ];
 
