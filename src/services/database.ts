@@ -1059,6 +1059,26 @@ const defaultUsers: User[] = [
     designation: 'AI/ML Mentor',
     organization: 'Gonexora Techs',
     password: 'Dharshan@123'
+  },
+  {
+    id: 'joelthambiraj994@gmail.com',
+    email: 'joelthambiraj994@gmail.com',
+    name: 'JOEL THAMBIRAJ',
+    role: 'EMPLOYEE',
+    avatarUrl: 'https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=150',
+    designation: 'AI/ML Intern',
+    organization: 'Gonexora Techs',
+    password: 'Nexora@123'
+  },
+  {
+    id: 'joelthambiraj@nexora.com',
+    email: 'joelthambiraj@nexora.com',
+    name: 'JOEL THAMBIRAJ',
+    role: 'EMPLOYEE',
+    avatarUrl: 'https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=150',
+    designation: 'AI/ML Intern',
+    organization: 'Gonexora Techs',
+    password: 'Joel@123'
   }
 ];
 
